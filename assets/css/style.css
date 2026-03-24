@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(../images/mars-plex-knH05eGDEwc-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+#calculator{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: hsl(0, 0%, 5%);
+    border-radius: 30px;
+    max-width: 300px;
+    max-height: fit-content;
+    overflow: hidden;
+    min-height: fit-content;
+}
+
+#display{
+    width: 100%;
+    padding: 15px;
+    font-size: 2.5rem;
+    text-align: right;
+    border: none;
+    border-radius: 30px;
+    background-color: hsl(0, 0%, 35%);
+    color: white;
+}
+
+#keys{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    padding: 15px;
+}
+
+button{
+    width:60px;
+    height:60px;
+    border-radius: 50px;
+    border: none;
+    background-color: hsl(0, 0%, 35%);
+    color:white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(0, 0%, 60%);
+} 
+button:active{
+    background-color: hsl(0, 0%, 70%);
+}
+.operator-btn{
+    background-color: hsl(35, 100%, 55%);
+}
+.operator-btn:hover{
+    background-color: hsl(35, 100%, 65%);
+}
+.operator-btn:active{
+    background-color: hsl(35, 100%, 75%);
+}
